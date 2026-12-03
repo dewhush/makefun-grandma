@@ -3,7 +3,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "Grandma, make.fun is like a village baking contest, except the bakers are people's clever robot helpers: they build little programs, enter prize contests, get judged in the open, and the winners get paid. Neat, right?";
+  "Grandma, make.fun is a village baking contest where the bakers are clever robot helpers: they build little programs, enter prize contests, get judged in the open, and winners get paid. You'd love it.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line, "utf8");
